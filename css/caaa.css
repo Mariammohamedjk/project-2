@@ -1,0 +1,1072 @@
+*{
+    padding: 0%;
+    margin: 0;
+     box-sizing: border-box; 
+}
+body{
+    background-color: antiquewhite;
+    height: 5000px;
+    position: relative;
+    perspective: 700px;
+   
+ 
+}
+.imges-home{
+     /* position: relative; */
+    background-image: url(../imges/brownmske.jpg);
+    background-size:cover;
+
+}
+/* //////////////////////after and befor */
+.navi{
+    list-style: none;
+    display: flex;
+    padding: 5px;
+
+}
+.navi li a {
+    position: relative;
+      padding: 0 7px;
+}
+.navi li a::before,.navi li a::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    height: 15px;
+     /* transform: translateY(-50%) scaleY(0); */
+    background:#b57b5a;
+  transform: scaleY(0);     
+  transition: transform 0.3s ease;
+}
+.navi li a::before{
+    left: 0;
+    transform-origin: top;
+}
+.navi li a::after{
+    right: 0;
+    transform-origin: bottom;
+}
+.navi li a:hover::before,
+.navi li a:hover::after
+ {
+  transform: scaleY(1.2);
+  /* transform: translateY(-50%) scaleY(1.2); */
+}
+.nagi {
+  list-style: none;
+  display: flex;
+  gap: 2px;
+  margin-top: -40px;
+  margin-left: -40px;
+}
+
+.nagi li a {
+  position: relative;
+  padding: 8px 12px; /* مسافة جوه المربع */
+  display: inline-block;
+}
+
+
+.nagi li a::before,
+.nagi li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #b57b5a;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nagi li a::before {
+  top: 0;
+  transform-origin: right;
+}
+
+.nagi li a::after {
+  bottom: 0;
+  transform-origin: left;
+}
+
+.nagi li a span::before,
+.nagi li a span::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: #b57b5a;
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.nagi li a span::before {
+  left: 0;
+  transform-origin: bottom;
+}
+
+.nagi li a span::after {
+  right: 0;
+  transform-origin: top;
+}
+
+
+.nagi li a:hover::before,
+.nagi li a:hover::after {
+  transform: scaleX(1);
+}
+
+.nagi li a:hover span::before,
+.nagi li a:hover span::after {
+  transform: scaleY(1);
+}
+/* ///////// */
+.click{
+color: azure; ;
+}
+.click:hover{
+    color: red;
+    cursor: pointer;
+}
+.circule{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: red;
+    margin-top: -32px;
+  transition: transform 0.3s ease; 
+  text-align: center;
+}
+.circule:hover {
+    transform: translateY(-10px);
+    color: antiquewhite;
+}
+/* hi hiver icone */
+.hi{
+    color: azure;
+     transition: transform 0.2s ease; 
+}
+.hi:hover{
+    color: red;
+      transform: rotatey(180deg);
+
+}
+/* الي معذبني */
+.text{
+    height: 500PX;
+    width: 400px;
+    /* border: solid red 2px; */
+    margin-left: 100PX;
+    margin-top: 130PX;
+}
+.ISHO1{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 170px;
+    font-family: 'Dancing Script', cursive;
+    
+     color: #c9b60b;
+  text-shadow: 
+    2px 2px 5px rgba(24, 3, 6, 0.6), /* وردي فاتح */
+    -2px -2px 5px rgba(173, 216, 230, 0.6); /* أزرق فاتح */
+}
+.ISHO2{
+     font-size: 40px;
+ font-family: 'Montserrat', sans-serif;
+  font-weight: 700; 
+ text-align: center;
+ margin-top: 15px;
+ text-shadow: 
+    1px 1px 4px rgba(255, 182, 193, 0.7), /* Pink Light */
+    -1px -1px 4px rgba(144, 238, 144, 0.7); /* Green Light */
+
+}
+.pisho{
+    text-align: center;
+    color: rgba(240, 248, 255, 0.733);
+    margin-top: 22px;
+}
+.bibi1{
+    width: 100px;
+    height: 50px;
+    margin-left: 150px;
+    margin-top: 30px;
+    color: azure;
+    background-color:black;
+    padding: 0%;
+    border: 0;
+    transition: all 1s;
+}
+.bibi1:hover{
+    background-color: aliceblue;
+    color: black;
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+nav{
+    padding: 5px;
+    width: 100%;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+.NANI{
+margin-left: 100PX;
+}
+a{
+    
+    margin-top: 30px;
+    text-decoration: none;
+    color: azure;
+     margin-left:20PX;
+
+
+}
+.NANI1{
+    margin-left: 500px;
+}
+.f1{
+    color: azure;
+    margin-left: 20px;
+    
+}
+.f11{
+    color: azure;
+    margin-left: 50px;
+
+}
+.header1{
+    display: flex;
+    width: 100%;
+    height: 68px;
+    background-color:rgba(0, 0, 0, 0.527) ;
+    top: 0%;
+    /* justify-content:flex-start; */
+    align-items:  center;
+    /* margin-top: -10px; */
+}
+
+.img1{
+    width: 180px;
+    height: 100px;
+    margin-left:70px ;
+}
+
+
+
+.tinydiv{
+    margin-top: 40px;
+    background: black;
+    width: 100%;
+    height: 30px;
+}
+
+.tinydiv-p{
+    color: rgba(240, 255, 255, 0.9);
+    margin-top: -50px;
+    text-align: center;
+     /* display: inline; */
+}
+.tinydiv-a{
+    text-decoration: underline;
+    color: #c99d0b;
+    transition: all 2s;
+   /* display: inline-block; */
+     
+}
+.tinydiv-a:hover{
+    transform: scaleY(1.2);
+}
+.trend{
+    margin-top: 50px;
+    }
+.trend-text{
+    display: inline;
+    font-size: 40px;
+    color: rgba(0, 0, 0, 0.774);
+    text-transform: capitalize;
+    margin-left: 140px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.a-sec2{
+    /* margin-left: 200px; */
+    color: black;
+    font-size: 18px;
+}
+.hero-line{
+    margin-top: 27px;
+    width: 84%;
+    height: 0.7px;
+    margin-left: 140px;
+}
+.week-glam{
+    color: rgb(153, 9, 9);
+}
+.glam-line{
+    height: 3px;
+    width: 55px;
+    background-color: brown;
+     margin-left: 900px;
+}
+.parent{
+position: relative;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.h2-custom{
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   /* margin-left: 450px; */
+   text-align: center;
+   margin-top: 60px;
+}
+.p-custom{
+    line-height: 1.5;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.774);
+    padding: 30px;
+    text-align: center;
+    }
+.custom{
+    position: relative;
+    height: 420px;
+    width: 100%;
+    /* border: solid red 4px; */
+    background-color: beige;
+}
+.ll {
+  font-size: 34px;
+  color: rgba(128, 128, 128, 0.63);
+  cursor:pointer;
+  margin-top: 140px;
+   transition: transform 0.3s ease; 
+     display: inline-block;
+  
+}
+
+.ll:hover {
+  color:rgba(0, 0, 0, 0.658);
+
+  transform: scale(1.1);
+}
+.i-pre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.imga-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hot-girl-text{
+    text-align: center;
+}
+.girl-hot{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+      position: relative;
+    height: 720px;
+    width: 100%;
+    /* border: solid red 4px; */
+    background-color: beige;
+}
+.girl-conteent{
+    display: flex;
+    
+    width: 80%;
+    
+    /* padding: 20px; */
+}
+.doja1{
+     width:350px;
+      height:450px;
+}
+.browen-girl img:hover{
+     transform: scale(1.1);
+}
+.browen-girl{
+    width: 400px;
+    height: 700px;
+   /* border: solid red 4px; */
+   margin-left: 20px;
+}
+.textt1{
+    color: rgba(0, 0, 0, 0.363);
+    padding: 10px;
+}
+.h2-brown:hover{
+    color: #b57b5a;
+}
+.a-baby{
+    margin-top: 20px;
+    text-decoration: underline;
+    color: black;
+     display: inline-block;  
+    transition: transform 0.3s ease; 
+}
+.a-baby:hover{
+  transform: scale(1.1);
+}
+.h2-brown{
+    padding: 7px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.baby-girl{
+     color: rgba(0, 0, 0, 0.596);
+    padding: 10px;
+
+}
+.parent-icone{
+    height: 429px;     
+   
+    
+
+}
+.biffatherparent{
+    margin-top: 100px;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-evenly;
+    align-items: center;
+}
+.h3-icone{
+     text-align: center;
+}
+.icone{
+    padding: 20px;
+    color: rgba(0, 0, 0, 0.336);
+    font-size: 50px;
+    text-align: center;
+    margin-left:30px ;
+    transition: all 0.3s;
+}
+.p-icone{
+    line-height: 1.5;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.774);
+    /* padding: 10px; */
+    text-align: center;
+
+}
+.icone:hover{
+    color: black;
+    transform: rotate(-180deg);
+    
+}
+.kook{
+    margin-top: -150px;
+      background: linear-gradient(135deg, #4b2e2e, #b57b5a, #e2c391e7);
+  color: white;
+  padding:20px;
+
+
+    width: 100%;
+    height: 100vh;
+}
+.dady{
+     display: flex;
+    justify-content:space-evenly;
+}
+.contentfooter{
+    display: flex;
+    justify-content: space-evenly;
+}
+.bo1{
+    background-color: #4b2e2e;
+    color: antiquewhite;
+}
+.bo1:hover{
+ transform: scale(1.1);}
+    
+.h-footer{
+    color: rgb(230, 80, 155);
+}
+.a-footer{
+    text-decoration: none;
+    display: block;
+    transition: all 2s;
+}
+.a-footer:hover{
+     text-decoration:underline;
+     transform: scale(1.1);
+    
+}
+.fuvk{
+    display: block;
+}
+.hlast-footer{
+    text-align: center;
+    color: black;
+}
+.img-footer{
+    padding: 40px;
+}
+.icone-footer{
+    margin-left: 10px;
+    font-size: 20px;
+    color: rgba(250, 235, 215, 0.562);
+}
+.icone-footer:hover{
+    color: black;
+    transform: scale(1.3);
+    
+}
+
+/* ////////////////////////////////////////////////////// */
+/* stooooooooooooooooop */
+.fexpapa{
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* margin-left: -50px; */
+}
+
+
+.beko {
+    background-image: url(../imges/lipstgirl.jpg);
+    background-size: cover;
+  width: 225px;
+  height: 355px;
+  perspective: 600px; /* هنا البعد 3D */
+}
+
+.seko {
+  width: 220px;
+  height: 355px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+/* الوجه الأمامي */
+.front,
+.back {
+  position: absolute;
+ width: 220px;
+  height: 355px;
+  backface-visibility: hidden; /* مهم جدا */
+}
+
+.front {
+  background: url(../imges/lipstgirl.jpg) no-repeat center/cover;
+}
+
+/* الوجه الخلفي */
+.back {
+  background: url(../imges/lipred.jpg) no-repeat center/cover;
+  transform: rotateY(180deg);
+}
+
+/* الحركة */
+.seko:hover {
+  transform: rotateY(180deg);
+}
+  .actions{
+    margin-left: 200px;
+    margin-top: 200px;
+  }
+  .cart{
+    font-size: 25px;
+  }
+
+  
+/* /////////////////////// */
+.colletionh{
+text-align: center;
+font-size: 30px;
+}
+
+.product-card {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  overflow: hidden;
+}
+
+.product-card .main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hover-card {
+  position: absolute;
+  top: -100%; /* يبدأ مختفي فوق */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: top 0.4s ease;
+}
+
+.product-card:hover .hover-card {
+  top: 0; /* لما نعمل hover ينزل */
+}
+
+.hover-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.iconss {
+  display: flex;
+  gap: 15px;
+}
+
+.icons i {
+  font-size: 20px;
+  cursor: pointer;
+}
+.fixoo{
+  padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.fixo{
+    height: 500px;
+
+}
+/* //////// /// */
+.heart {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-color:rgb(179, 7, 59);
+  transform: rotate(-45deg);
+  margin: 0 4px;
+  animation: heartbeat 1s infinite;
+  position: relative;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background-color:rgb(179, 7, 59);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -7px;
+  left: 0;
+}
+
+.heart::after {
+  left: 7px;
+  top: 0;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: rotate(-45deg) scale(1);
+  }
+  50% {
+    transform: rotate(-45deg) scale(1.3);
+  }
+}
+/* //////////// */
+.firsfixo{
+    display: flex;
+      gap: 20px;
+      /* background: #fff; */
+      /* padding: 10px 20px; */
+      /* font-family: Arial, sans-serif; */
+}
+.firsfixo a{
+     text-decoration: none;
+      color:#fff;
+      font-size: 16px;
+      /* padding: 6px 12px; */
+}
+.dropdown {
+      position: relative;
+    }
+    .dropdown > a {
+      border: 1px solid red;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+    .contentofproduct {
+      display: none;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      min-width: 300px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* عمودين */
+      gap: 20px;
+      z-index: 1;
+      transition: all 3s;
+    }
+.contentofproduct h4{
+     margin: 0 0 10px;
+      font-size: 14px;
+      border-bottom: 1px dotted #aaa;
+      padding-bottom: 5px;
+    
+}
+.contentofproduct  a {
+      display: block;
+      padding: 6px 0;
+      color: #000;
+      font-size: 16px;
+      /* overflow: hidden; */
+    }
+    .contentofproduct a:hover {
+      color: #e74c3c;
+      transform: scaley(1.1);
+    }
+
+.down{
+    color: #fff;
+    font-size: 10px;
+}
+.popo:hover,
+.popo:hover .down {
+  color: #e74c3c;
+}
+
+    /* نخفي القائمة في الوضع العادي */
+.dropdown .contentofproduct {
+  display: none;
+  position: absolute; 
+  top: 100%; /* يظهر تحت الزر */
+  left: 0;
+  background: rgba(255, 255, 255, 0.692);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  z-index: 1000;
+  transition: all 2s;
+}
+
+/* نظهرها عند hover */
+.dropdown:hover .contentofproduct {
+  display: grid;
+   
+}
+/* ///////////ثاني سيكشن يا كوكو */
+.IMEGES-PRODUCT{
+    display: flex;
+    
+     justify-content:space-evenly;
+    align-items:center;
+   
+    padding: 40px;
+    position: relative;
+}
+.section2{
+  padding:30px 0;
+  width: 85%;
+  margin: auto;
+  display: flex;
+justify-content: space-between;
+gap: 20px;
+}
+.things{
+  position: relative;
+  height: 450px;
+width:  350px;
+  overflow: hidden;
+  transition: all 3s;
+}
+.data{
+  width: 100%;
+  height: 30% ;
+  bottom: 0px;
+  left: 0;
+  position: absolute;
+  padding-top: 114px;
+  text-align: center;
+   transition: all 1s;
+}
+
+.things:hover .data{
+padding-top: 0;
+
+}
+.things:hover img{
+  transform: scale(1.1);
+}
+.things::after{
+  position: absolute;
+  content:"";
+  width: 100%;
+  height: 20%;
+  bottom: 0;
+  left: 0;
+  background: -webkit-linear-gradient(top,rgba(255, 255, 255, 0),rgba(128, 128, 128, 0.4),rgba(0, 0, 0, 0.6))
+  
+}
+.claso {
+  color: #c99d0b;
+  font-size: 30px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.616);
+}
+
+
+
+
+
+/*       section3 */
+.contin8{
+  width: 86%;
+  height: 500px;
+  margin: auto;
+  /* background-color: #4b2e2e; */
+}
+.trendo{
+  position: relative;
+  margin-top: 70px;
+}
+.tito{
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: -20px;
+
+}
+.icon8 a i{
+  text-align: center;
+}
+
+ .tito .producttito{
+  position: relative;
+   /* justify-content: center;  */
+   
+}
+.trendo .producttito .icon8{
+  text-align: center;
+width: 30px;
+ position: absolute;
+  bottom: 84px; 
+  left: 25%; 
+  transform: translateX(-50%);
+  display: flex;
+  
+  z-index: 300;
+
+
+}
+.trendo .producttito .icon8 a {
+ color: #000;
+  font-size: 25px;
+  width: 50px;
+  /* background-color: #cebaba; */
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  /* visibility: hidden; */
+  opacity: 0;
+  transform: translateY(-30%);
+  transition: 0.5s;
+}
+
+
+.icon8 a i {
+  cursor: pointer;
+  color: #000; 
+  transition: 0.3s;
+}
+
+.icon8 a:hover i {
+  
+   color: #e74c3c;      
+  transform: scale(1.2);
+}
+
+.producttito:hover .icon8 a {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.trendo .producttito::after {
+  content: "";
+  width: 100%;
+  height: 88%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  background: url(../imges/lipred.jpg);
+  background-size: cover;
+  backface-visibility: hidden;
+  transform: rotateY(180deg);
+  transition: 1s;
+  transform-style: preserve-3d;
+}
+
+.producttito:hover::after {
+  transform: rotateY(0deg);
+}
+.what{
+    
+  margin: auto;
+}
+.what p{
+  margin-top: 10px;
+  text-align: center;
+
+}
+.what a{
+  
+    margin-top: 10px;
+ margin-left: 50px;
+  color: #000;
+}
+.what a:hover{
+  color: #e74c3c;
+}
+/* last ttttttttttttttttttttttouch */
+.contnono{
+    width: 86%;
+  height: 500px;
+  margin: auto;
+  /* background-color: #4b2e2e; */
+   margin-top: 30px;
+   margin-left: 110px;
+
+}
+.mayulike{
+   margin-top: 30px;
+  position: relative;
+  margin-top: 70px;
+}
+.product-maylike{
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: -20px;
+
+}
+
+.mayulike .product-maylike div{
+  overflow: hidden;
+}
+.mayulike .product-maylike div{
+  width: 24%;
+  /* height: 500px; */
+  margin-top: -30px;
+  /* text-align: center; */
+  position: relative;
+  perspective: 1000px
+}
+
+.ulikebaby{
+  position: relative;
+}
+.ulikebaby .product-maylike div .icob{
+  width: 60%;
+  /* height: 10%; */
+  display: flex;
+  position: absolute;
+  left: 10%;
+  bottom: 30%;
+  z-index: 10;
+}
+.ulikebaby .product-maylike div .icob a{
+  color: #16161a;
+  width: calc(100% / 3);
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 28px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(30%);
+  transition: 1s;
+  text-align: center;
+
+}
+
+.div:hover::after {
+  transform: translateY(0%);
+  visibility: visible;
+}
+.ulikebaby .product-maylike div:hover .icob a{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.ulikebaby .product-maylike div .icob a:hover{
+    background: #f00;
+    color: #fff;
+
+}
+.mayulike .product-maylike  div::after{
+  background: url(../imges/ishado.jpg);
+    background-size: auto;
+  background-size: cover;
+  transform: translateY(-75%);
+  opacity: 0;
+  visibility: hidden;
+
+}
+.mayulike .product-maylike div::after{
+  content: "";
+  width: 83%;
+  height: 86%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  /* background: url(../images/trend1-hover.jpg); */
+  background-size: cover;
+  backface-visibility: hidden;
+  /* transform: rotateY(180deg); */
+  transition: 1s;
+  transform-style: preserve-3d;
+}
+.mayulike .product-maylike div:hover::after{
+  opacity: 1;
+    transform: rotateY(0deg);
+    visibility: visible;
+}
+.whatto{
+  display: inline;
+}
+.whatto a{
+  color: #000;
+  /* margin-top: 50px; */
+  text-align: center;
+}
+.whatto a:hover{
+  color: #e74c3c;
+}
+.whatto p{
+  text-align: center;
+  margin-top: 20px;
+  margin-left: -50px;
+}
